@@ -1,0 +1,25 @@
+{
+    "usuarios": [ 
+        { 
+            "nome": "Eduardo", 
+            "senha": 123 
+        }
+    ],
+
+    "pontuacoes": [
+        { 
+            "nome": "Eduardo", 
+            "pontos": 3
+        }
+    ],
+
+    "perguntas": [
+        { 
+            "questao": "Qual o primeiro jogo da fromsoftware?",
+            "opcaoCorreta": "King's Field",
+            "opcao2": "Armored Core",
+            "opcao3": "Demon's souls",
+            "opcao4": "Elden Ring"
+        }
+    ]
+}
